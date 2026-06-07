@@ -1,0 +1,6 @@
+{
+  "name": "BloodOS",
+  "description": "Continuous Blood Orchestration & Intelligent Care Platform for Thalassemia. Integrates automated donor pairing, IoT Hemo-Hub feeds, and digital health twins.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
